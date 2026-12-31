@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>No Fairy Tale At All 2D World | Lux Beyond Studio</title>
+<meta name="description" content="A fast 2D anime action RPG starring Ashen, Mimi and Serena. Download the free Windows demo from Lux Beyond Studio.">
+<meta name="theme-color" content="#0b0a14">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://luxbeyondstudio.com/">
+<meta property="og:title" content="No Fairy Tale At All 2D World">
+<meta property="og:description" content="A fast 2D anime action RPG starring Ashen, Mimi and Serena. Free Windows demo.">
+<meta property="og:image" content="https://luxbeyondstudio.com/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-win" viewBox="0 0 24 24"><path d="M2 4.6 10.5 3.4v8.1H2zM11.6 3.2 22 1.8v9.7H11.6zM2 12.6h8.5v8.1L2 19.5zM11.6 12.6H22v9.7l-10.4-1.4z"/></symbol>
+  <symbol id="i-yt" viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .6 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .4-4.8 31 31 0 0 0-.4-4.8zM9.7 15.4V8.6l5.9 3.4z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18.2 2.5h3.4l-7.4 8.4 8.7 11.6h-6.8l-5.3-7-6.1 7H1.2l7.9-9L.8 2.5h7l4.8 6.4zM17 20.4h1.9L6.9 4.4h-2z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M8.5 3 17.5 12l-9 9" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+</svg>
+
+<div class="loader" aria-hidden="true"><img src="assets/logo.webp" width="1400" height="453" alt=""><i></i></div>
+<a class="skip" href="#characters">Skip to content</a>
+<canvas id="embers" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <a class="brand" href="#top"><span aria-hidden="true">✦</span> LUX BEYOND STUDIO</a>
+  <nav aria-label="Main">
+    <a href="#characters">Characters</a>
+    <a href="#game">The Game</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#studio">Studio</a>
+  </nav>
+  <div class="social">
+    <a data-link="youtube" href="https://www.youtube.com/channel/UCuJoUYOH1hnqkejkKs84h_Q" aria-label="YouTube"><svg><use href="#i-yt"/></svg></a>
+    <a data-link="x" href="https://x.com/LuxBeyondStudio" aria-label="X (Twitter)"><svg><use href="#i-x"/></svg></a>
+  </div>
+  <a class="nav-get" data-link="itch" href="https://luxbeyondstudio.itch.io/no-fairy-tale-at-all-2d-world-demo">Download Demo</a>
+</header>
+
+<nav class="rail" aria-label="Sections">
+  <a href="#top"><span>Home</span></a>
+  <a href="#characters"><span>Characters</span></a>
+  <a href="#game"><span>The Game</span></a>
+  <a href="#gallery"><span>Gallery</span></a>
+  <a href="#studio"><span>Studio</span></a>
+</nav>
+
+<main>
+  <!-- opening -->
+  <section class="panel hero" id="top">
+    <div class="live" id="live-hero" data-focus=".5"><img src="assets/live-trio.webp" width="1920" height="1080" fetchpriority="high" alt="Mimi, Ashen and Serena running through moonlit ruins" data-name="Key art"></div>
+    <div class="hero-text">
+      <h1><img src="assets/logo.webp" width="1400" height="453" alt="No Fairy Tale At All 2D World"></h1>
+      <p class="tagline">Not every chapter reveals the whole truth—some are forged in steel, loyalty, and black-and-blue flame.</p>
+      <div class="actions">
+        <a class="plate" data-link="itch" href="https://luxbeyondstudio.itch.io/no-fairy-tale-at-all-2d-world-demo"><svg aria-hidden="true"><use href="#i-win"/></svg><span><b>Download Windows Demo</b><small>Free on itch.io</small></span></a>
+        <a class="plate plain" id="watch" href="#game" hidden><svg aria-hidden="true"><use href="#i-yt"/></svg><span><b>Watch the Trailer</b><small>On YouTube</small></span></a>
+      </div>
+      <ul class="badges"><li>Windows PC</li><li>Xbox &amp; KBM Auto-Switching UI</li><li>Tag-In Party Combat</li></ul>
+    </div>
+  </section>
+
+  <!-- characters -->
+  <section class="panel stage" id="characters" data-hero="ashen">
+    <div class="live" id="live-stage" data-focus=".765"><img id="stage-img" src="assets/live-ashen.webp" width="1920" height="1080" alt="Ashen" data-name="Ashen"></div>
+    <div class="who" id="who" role="tabpanel" aria-labelledby="tab-ashen">
+      <h2 id="hero-name">Ashen</h2>
+      <p class="role" id="hero-role">Wielder of Black-and-Blue Flames</p>
+      <blockquote id="hero-quote">“Stay behind me. This fire knows who to spare.”</blockquote>
+      <p id="hero-bio">Calm, protective, and hard to knock down. At 28, Ashen leads from the front with a longsword wrapped in black-and-blue flame, and he never leaves anyone behind.</p>
+      <ul class="tags" id="hero-tags"><li>Longsword</li><li>Black-and-blue flame</li><li>Protective leader</li><li>Age 28</li></ul>
+    </div>
+    <div class="faces" role="tablist" aria-label="Choose a character">
+      <button role="tab" id="tab-ashen" aria-controls="who" aria-selected="true" data-hero="ashen"><i><img src="assets/face-ashen.webp" width="400" height="280" alt=""></i><span>Ashen</span></button>
+      <button role="tab" id="tab-mimi" aria-controls="who" aria-selected="false" tabindex="-1" data-hero="mimi"><i><img src="assets/face-mimi.webp" width="400" height="280" alt=""></i><span>Mimi</span></button>
+      <button role="tab" id="tab-serena" aria-controls="who" aria-selected="false" tabindex="-1" data-hero="serena"><i><img src="assets/face-serena.webp" width="400" height="280" alt=""></i><span>Serena</span></button>
+    </div>
+  </section>
+
+  <!-- gameplay -->
+  <section class="panel play" id="game">
+    <div class="reel">
+      <video muted playsinline preload="none" poster="assets/play-combat.webp" data-src="assets/play-combat.mp4" class="on" aria-label="Gameplay: a Trinity Strike in Downtown"></video>
+      <video muted playsinline preload="none" poster="assets/play-home.webp" data-src="assets/play-home.mp4" aria-label="Gameplay: Mimi and Serena playing at Home Base"></video>
+      <video muted playsinline preload="none" poster="assets/play-pc.webp" data-src="assets/play-pc.mp4" aria-label="Gameplay: Ashen's solo strike"></video>
+    </div>
+    <div class="modes">
+      <button type="button" aria-pressed="true"><h3>Tag-In Party Combat</h3><p>Swap allies mid-battle and chain synchronized elemental switch attacks. The two you aren't playing stay in the fight right beside you.</p><i></i></button>
+      <button type="button" aria-pressed="false"><h3>Painted 2D Art &amp; Gallery</h3><p>Expressive portraits, Story CGs, keepsakes and original tracks. When the fighting stops, go home to the people you fight for.</p><i></i></button>
+      <button type="button" aria-pressed="false"><h3>Built for Windows PC</h3><p>Use an Xbox controller or keyboard and mouse. The button pictures on screen change by themselves to match what you're holding.</p><i></i></button>
+    </div>
+  </section>
+
+  <!-- pictures -->
+  <section class="panel shots" id="gallery">
+    <h2>Gallery</h2>
+    <div class="flow">
+      <button class="shot" type="button"><img src="assets/screenshot-1.webp" width="1600" height="900" loading="lazy" alt="Trinity Strike: blue flame, violet blades and blossoms together" data-name="Trinity Strike"></button>
+      <button class="shot" type="button"><img src="assets/screenshot-2.webp" width="1600" height="900" loading="lazy" alt="The party fighting in Downtown" data-name="Downtown"></button>
+      <button class="shot" type="button"><img src="assets/screenshot-4.webp" width="1600" height="900" loading="lazy" alt="Mimi and Serena laughing together at Home Base" data-name="Home Base"></button>
+      <button class="shot" type="button"><img src="assets/screenshot-3.webp" width="1600" height="900" loading="lazy" alt="Ashen patting Mimi on the head at Home Base" data-name="Head Pat"></button>
+    </div>
+    <div class="flow-nav">
+      <button type="button" class="arrow back" aria-label="Previous picture"><svg><use href="#i-arrow"/></svg></button>
+      <p id="shot-name" aria-live="polite">Trinity Strike</p>
+      <button type="button" class="arrow" aria-label="Next picture"><svg><use href="#i-arrow"/></svg></button>
+    </div>
+  </section>
+
+  <!-- last call -->
+  <section class="closing">
+    <img src="assets/banner-logo.webp" width="1920" height="823" loading="lazy" alt="Mimi and Serena on either side of the No Fairy Tale At All 2D World logo" data-name="No Fairy Tale At All 2D World">
+    <a class="plate" data-link="itch" href="https://luxbeyondstudio.itch.io/no-fairy-tale-at-all-2d-world-demo"><svg aria-hidden="true"><use href="#i-win"/></svg><span><b>Download Windows Demo</b><small>Free on itch.io</small></span></a>
+  </section>
+</main>
+
+<footer id="studio">
+  <div class="foot">
+    <div>
+      <h2>Lux Beyond Studio</h2>
+      <p>An independent studio making dark-fantasy anime action games. <em>No Fairy Tale At All 2D World</em> is our first release.</p>
+      <p><a class="mail" href="mailto:support@luxbeyondstudio.com">support@luxbeyondstudio.com</a></p>
+    </div>
+    <ul class="links">
+      <li><a data-link="itch" href="https://luxbeyondstudio.itch.io/no-fairy-tale-at-all-2d-world-demo">itch.io</a></li>
+      <li><a data-link="youtube" href="https://www.youtube.com/channel/UCuJoUYOH1hnqkejkKs84h_Q">YouTube</a></li>
+      <li><a data-link="x" href="https://x.com/LuxBeyondStudio">X (Twitter)</a></li>
+    </ul>
+  </div>
+  <p class="copy">© 2026 Lux Beyond Studio</p>
+</footer>
+
+<dialog id="lightbox" aria-label="Picture">
+  <button class="close" type="button" aria-label="Close">✕</button>
+  <button class="arrow back" type="button" aria-label="Previous picture"><svg><use href="#i-arrow"/></svg></button>
+  <img alt="">
+  <button class="arrow" type="button" aria-label="Next picture"><svg><use href="#i-arrow"/></svg></button>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
