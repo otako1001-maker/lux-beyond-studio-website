@@ -145,6 +145,7 @@ p{text-wrap:pretty}
 footer{padding:44px var(--side) 28px}
 .foot{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:end}
 footer h2{font-size:clamp(1.6rem,3vw,2.3rem)}
+footer h3{font-size:1.2rem;color:var(--gold);margin-top:26px}
 footer p{color:var(--muted);margin-top:12px;max-width:36em}
 .mail{color:#a9c8ff;font-weight:600;overflow-wrap:anywhere}
 .links{display:flex;flex-wrap:wrap;gap:4px 30px;justify-content:flex-end;font-weight:600}
